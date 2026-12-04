@@ -50,5 +50,6 @@ Reglas: no repetir la misma foto en menos de 10 días; fotos de familia/hijos so
 | Archivo | Qué muestra | Temas | Encuadre | Fuente · autor · licencia |
 |---|---|---|---|---|
 | genericas/jubilados-de-espalda.jpg | Pareja de jubilados caminando de espalda, tomados de la mano (sin caras) | jubilados, adultos mayores, seguridad social, cuidados | pos top, focus center (las manos quedan abajo) | Wikimedia Commons "File:Senior-3336451 1920.jpg" · pasja1000 (Pixabay, https://pixabay.com/photos/senior-elderly-people-couple-3336451/) · CC0 1.0 |
+| genericas/rampa-real.jpg | Rampa con barandas de acero junto a un edificio, ventanas y puerta al fondo (sin personas reconocibles). Foto chica (300 px) ampliada: se ve algo blanda | inclusión, discapacidad, accesibilidad | pos top, focus center | Mandada por Esteban el 04/12/2026 para el post del 05/12 |
 
 Nota (pedido de Esteban, 04/12/2026): no usar ilustraciones dibujadas como fondo, se ven infantiles; solo fotos reales.
